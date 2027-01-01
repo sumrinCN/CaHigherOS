@@ -6,7 +6,7 @@
 
 CaCompany 虚构操作系统 **HigherOS** 的宣传片资料、安装光盘演示文稿与界面素材归档。
 
-[Release 1.1 下载](https://github.com/sumrinCN/HigherOS/releases/tag/1.1) · [宣传片（抖音）](https://v.douyin.com/PoHWF-TeoGs/)
+[Release 1.1 下载](https://github.com/sumrinCN/CaHigherOS/releases/tag/1.1) · [宣传片（抖音）](https://v.douyin.com/PoHWF-TeoGs/)
 
 </div>
 
@@ -25,7 +25,7 @@ HigherOS 是 CA 虚构企划中由 CaCompany 发布的虚构操作系统，首�
 ## 版本发布
 
 - **Release 1.1**：安装光盘镜像 `Higher安装光盘.zip`（约 22.6 MiB，23,653,609 字节），内含 5 份演示文稿：`higher.pptx`、`w13s.pptx`、`win to.pptx`、`win13pro.pptx`、`timeback.pptx`。
-  - 下载地址：[Release 1.1](https://github.com/sumrinCN/HigherOS/releases/tag/1.1)
+  - 下载地址：[Release 1.1](https://github.com/sumrinCN/CaHigherOS/releases/tag/1.1)
   - 说明：GitHub 上传时会自动去除资产文件名中的中文，Release 资产实际显示为 `Higher.zip`，文件内容与大小均与原始压缩包一致。
 - **1.0 版本已丢失**：当前仓库与 Release 均从 1.1 开始，1.0 版本未留存，暂无对应安装包与资料。
 
