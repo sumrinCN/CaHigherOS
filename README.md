@@ -4,7 +4,7 @@ CaCompany 虚构操作系统 **HigherOS** 的演示文稿、界面素材与资�
 
 ## 版本发布
 
-- **Release 1.1**：安装光盘镜像 `Higher安装光盘.zip`（约 22.6 MiB，内含 5 份 PPTX：`higher` / `w13s` / `win to` / `win13pro` / `timeback`），下载见 [GitHub Releases](https://github.com/sumrinCN/HigherOS/releases)。
+- **Release 1.1**：安装光盘镜像 `Higher安装光盘.zip`（约 22.6 MiB，内含 5 份 PPTX：`higher` / `w13s` / `win to` / `win13pro` / `timeback`），下载见 [Release 1.1](https://github.com/sumrinCN/HigherOS/releases/tag/1.1)（资产：`Higher安装光盘.zip`）。
 - **1.0 版本已丢失**：当前仓库与发布均从 1.1 开始，1.0 版本未留存，暂无对应安装包与资料。
 
 ## 来源
